@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.sqlite*
+report.csv
+.venv/
+.env
+*.xlsm
+*.accdb
+
+*.xlsx
+drafts.json
